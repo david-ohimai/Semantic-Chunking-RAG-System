@@ -1,0 +1,34 @@
+# Virtual Environment
+venv/
+
+# Environment variables
+.env
+*.cfg
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# ChromaDB local data
+chroma_data/
+
+# Uploaded RAG files
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / dist
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
